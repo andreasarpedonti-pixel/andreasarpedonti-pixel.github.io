@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.andrea.sportapp",
+    "sha256_cert_fingerprints": ["8B:C1:D8:35:A4:43:23:51:16:B6:55:EE:B5:A6:00:03:9F:FD:04:C3:DA:36:7E:D3:10:13:42:FF:92:64:DC:6A"]
+  }
+}]
